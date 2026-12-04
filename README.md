@@ -16,7 +16,7 @@
 
 I'm a **Software Developer** and **Computer Science student** at Ontario Tech University, with an Advanced Diploma in Computer Programming & Analysis from Durham College, where I graduated with a **5.0 GPA** and a **Leader of the Future Award**.
 
-I'm currently working as a **Software Developer (CO-OP)** at EHCOnomics Inc., where I built and launched a full company website, improved lead generation flows, and helped drive operational efficiency through thoughtful tech solutions.
+I'm currently finished a placement as a **Software Developer (CO-OP)** at EHCOnomics Inc., where I built and launched a full company website, improved lead generation flows, and helped drive operational efficiency through thoughtful tech solutions.
 
 I build things across the full stack, from native iOS apps to data science notebooks, and I enjoy building software that is practical, polished, and maintainable with a strong focus on clean architecture, thoughtful UI/UX, and clear technical communication.
 
