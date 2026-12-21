@@ -16,11 +16,11 @@
 
 I'm a **Computer Science student** at Ontario Tech University working on my honours thesis in **AI for health care** under Prof. Ken Pu. I also hold an Advanced Diploma in Computer Programming & Analysis from Durham College, where I graduated with a **5.0 GPA** and a **Leaders of the Future Award**.
 
-I'm currently a **UI Developer** helping Canadian Formatters through Brilliant Catalyst, working on interface code, branding and marketing tools. Before that, I built and launched a company website as a **Software Developer (CO-OP)** at EHCOnomics Inc.
+I'm currently a helping Canadian Formatters through Brilliant Catalyst, working on interface code, branding and marketing tools. Before that, I built and launched a company website as a **Software Developer (CO-OP)** at EHCOnomics Inc.
 
 - 🎓 B.S. Computer Science @ **Ontario Tech University** (2024–2027)
 - 🔬 Honours Thesis: AI in Health Care (2026–2027)
-- 💼 UI Developer @ **Canadian Formatters** (via Brilliant Catalyst)
+- 💼 Summer Research Intern @ **Ontario Tech University**
 - 📍 Durham Region, Ontario
 - 🎵 Into music, poetry, travel, gaming, and smart tech
 
