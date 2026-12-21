@@ -143,7 +143,7 @@ I'm always open to collaborating on interesting projects, chatting about tech, o
 
 - **LinkedIn:** [amelia-eric-markovic](https://www.linkedin.com/in/amelia-eric-markovic/)
 - **Email:** [ericmarkovica@gmail.com](mailto:ericmarkovica@gmail.com)
-- **Location:** Oshawa, Ontario
+- **Location:** Durham Region, Ontario
 
 ---
 
